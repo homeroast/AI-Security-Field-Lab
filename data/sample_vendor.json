@@ -1,0 +1,75 @@
+{
+  "vendor_name": "Northstar Collaboration Cloud (Synthetic Example)",
+  "assessment_date": "2026-12-20",
+  "business_service": "Hosted collaboration platform",
+  "data_types": [
+    "employee contact details",
+    "internal business documents"
+  ],
+  "business_criticality": "High",
+  "controls": [
+    {
+      "control_id": "IAM-01",
+      "domain": "Identity and access management",
+      "question": "Does the vendor enforce MFA for all privileged accounts?",
+      "inherent_severity": "critical",
+      "response_status": "implemented",
+      "evidence_status": "provided",
+      "notes": "Vendor states MFA is enforced; sample policy supplied."
+    },
+    {
+      "control_id": "IAM-02",
+      "domain": "Identity and access management",
+      "question": "Are access rights reviewed at least quarterly?",
+      "inherent_severity": "high",
+      "response_status": "partial",
+      "evidence_status": "missing",
+      "notes": "Vendor reports reviews occur, but no recent review record was supplied."
+    },
+    {
+      "control_id": "ENC-01",
+      "domain": "Data protection",
+      "question": "Is customer data encrypted at rest?",
+      "inherent_severity": "high",
+      "response_status": "implemented",
+      "evidence_status": "provided",
+      "notes": "Encryption statement supplied; technical configuration not independently verified."
+    },
+    {
+      "control_id": "IR-01",
+      "domain": "Incident response",
+      "question": "Is the incident response plan tested at least annually?",
+      "inherent_severity": "high",
+      "response_status": "unknown",
+      "evidence_status": "missing",
+      "notes": "Questionnaire response says the vendor is confirming."
+    },
+    {
+      "control_id": "BCP-01",
+      "domain": "Business continuity",
+      "question": "Are recovery objectives documented and tested?",
+      "inherent_severity": "medium",
+      "response_status": "not_implemented",
+      "evidence_status": "missing",
+      "notes": "Vendor indicates formal recovery testing is not currently performed."
+    },
+    {
+      "control_id": "LOG-01",
+      "domain": "Security monitoring",
+      "question": "Are security events centrally logged and monitored?",
+      "inherent_severity": "medium",
+      "response_status": "implemented",
+      "evidence_status": "provided",
+      "notes": "High-level monitoring overview supplied."
+    },
+    {
+      "control_id": "SDLC-01",
+      "domain": "Secure development",
+      "question": "Are applications tested for vulnerabilities before release?",
+      "inherent_severity": "medium",
+      "response_status": "partial",
+      "evidence_status": "provided",
+      "notes": "Vendor describes automated scanning; independent penetration test summary not supplied."
+    }
+  ]
+}
